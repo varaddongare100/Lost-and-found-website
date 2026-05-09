@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REPORT ITEM</title>
+    <link rel="stylesheet" href="styles2.css">
+</head>
+<body>
+    <section class="report-page">
+
+  <h1>Report Lost or Found Item</h1>
+  <p class="subtitle">
+    Help reunite items with their owners using our AI-powered matching system
+  </p>
+
+  <!-- Toggle Buttons -->
+  <div class="toggle-buttons">
+    <button class="active">Report Lost Item</button>
+    <button>Report Found Item</button>
+  </div>
+
+  <div class="report-container">
+
+    <!-- LEFT: FORM -->
+    <div class="form-box">
+
+      <label>Category</label>
+         <select name="category" required>
+    <option value="" disabled selected>Select a category</option>
+    <option value="electronics">Electronics</option>
+    <option value="wallet">Wallet</option>
+    <option value="mobile">Mobile Phone</option>
+    <option value="bag">Bag</option>
+    <option value="documents">Documents</option>
+    <option value="jewelry">Jewelry</option>
+    <option value="keys">Keys</option>
+    <option value="other">Other</option>
+      </select>
+
+      <label>Description</label>
+      <textarea placeholder="Describe the item in detail (color, brand, distinguishing features, etc.)"></textarea>
+
+      <label>Location</label>
+      <input type="text" placeholder="Where was the item lost or found?" />
+
+      <label>Contact Information</label>
+      <input type="text" placeholder="Email or phone number" />
+
+      <button class="submit-btn">Report Lost Item</button>
+
+    </div>
+
+    <!-- RIGHT: SIDE CARDS -->
+    <div class="side-cards">
+
+      <div class="card blue">
+        <h3>💡 Tips for Better Matches</h3>
+        <ul>
+          <li>Include specific details (color, brand, patterns)</li>
+          <li>Mention unique identifying features</li>
+          <li>Be as accurate as possible about location</li>
+          <li>Provide a working contact method</li>
+        </ul>
+      </div>
+
+      <div class="card green">
+        <h3>📍 How It Works</h3>
+        <p>
+          Our AI system analyzes item descriptions and automatically matches
+          Lost items with Found items based on similarity.
+        </p>
+        <button class="small-btn">View Matches</button>
+      </div>
+
+      <div class="card purple">
+        <h3>📊 Browse Items</h3>
+        <p>Check out other items reported in your area.</p>
+        <button class="small-btn">Browse Feed</button>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+</body>
+</html>

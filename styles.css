@@ -1,0 +1,511 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background-color: #0b0f1a;
+}
+ /* header */
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: linear-gradient(90deg,#0b0f1a,#0e1a2b);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+     position: fixed;
+     top: 0;
+     left: 0;
+     width: 100%;
+     z-index: 1000;
+}
+
+
+/* left side  */
+
+.left{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+}
+.logo{
+    font-size: 28px;
+    color: #00f7ff;
+}
+
+.left h4 {
+    color: #00f7ff;
+    font-size: 24px;
+    font-weight: 600;
+    text-shadow: 0 0 8px rgb(0,247,255,1);
+     background: linear-gradient(90deg, #c2e848, #bf0fa5);
+   -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* right side button */
+
+.right {
+    display: flex ;
+    gap: 15px;
+}
+
+/* common button style  */
+
+.btn{
+    padding: 10px 18px;
+    border: none;
+    border-radius:12px ;
+    font-size: 14px;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s ease;
+}
+
+/* purple button  */
+
+.purple {
+    background: linear-gradient(45deg, #6a5cff , #a855f7);
+    box-shadow: 0 0 10px rgba(168, 85, 247, 0.6);
+}
+
+.purple:hover{
+    box-shadow: 0 0 20px rgba(168, 85,247,1);
+}
+
+/* blue button  */
+
+.blue{
+    background: linear-gradient(45deg, #00c6ff, #00f7ff);
+    color: #000;
+    box-shadow: 0 0 10px rgba(168, 85, 247, 0.6);
+}
+
+.blue:hover {
+     box-shadow: 0 0 20px rgba(168, 85,247,1);
+}
+ 
+/* ---------------------------------------------------------------------------------------------------------------------------------------------- */
+/* Hero section  */
+
+.hero{
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    background: radial-gradient(circle at center, #0b1220, #05080f);
+    color: white;
+    padding: 20px
+}
+
+/* content  */
+
+.hero-content{
+    max-width: 900px;
+}
+
+/* heading  */
+
+.hero h1{
+    font-size: 60px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+/* gradient text  */
+
+.gradient-text {
+  background: linear-gradient(90deg, #00f7ff, #00ff88);
+   -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* White text */
+.white-text {
+  color: #d1d5db;
+}
+
+/* Paragraph */
+.hero p {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #9ca3af;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* Buttons container */
+.hero-buttons {
+  margin-top:40px ;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+/* Button base */
+.btn {
+  padding: 14px 28px;
+  border-radius: 14px;
+  font-size: 16px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+/* Cyan button */
+.cyan {
+  background: linear-gradient(135deg, #00c6ff, #00f7ff);
+  color: #001a1a;
+  box-shadow: 0 0 15px rgba(0, 247, 255, 0.6);
+}
+
+.cyan:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 25px rgba(0, 247, 255, 1);
+}
+
+/* Green button */
+.green {
+  background: linear-gradient(135deg, #00ff88, #00c853);
+  color: #002b1a;
+  box-shadow: 0 0 15px rgba(0, 255, 136, 0.6);
+}
+
+.green:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 25px rgba(0, 255, 136, 1);
+}
+
+
+/* ---------------------------------------------------------------------------------------------------------------------------------------- */
+/* Section */
+.steps {
+  padding: 80px 40px;
+  text-align: center;
+}
+
+/* Title */
+.steps h2 {
+  font-size: 36px;
+  color: #00f7ff;
+  margin-bottom: 50px;
+  text-shadow: 0 0 10px rgba(0, 247, 255, 0.4);
+}
+
+/* Grid */
+.steps-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+/* Card */
+.step-card {
+  background: rgba(15, 23, 42, 0.6);
+  border-radius: 16px;
+  padding: 30px 20px;
+  transition: 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+}
+
+/* Left glow border effect */
+.step-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 10%;
+  height: 80%;
+  width: 3px;
+  background: linear-gradient(to bottom, #00f7ff, transparent);
+  border-radius: 10px;
+}
+
+/* Needed for pseudo element */
+.step-card {
+  position: relative;
+}
+
+/* Hover effect */
+.step-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px rgba(0, 247, 255, 0.2);
+}
+
+/* Icon */
+.icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+/* Number */
+.step-card h3 {
+  color: #00f7ff;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+/* Title */
+.step-card h4 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #cbd5f5;
+}
+
+/* Description */
+.step-card p {
+  font-size: 14px;
+  color: #9ca3af;
+  line-height: 1.5;
+}
+
+/* -------------------------------------------------------------------------------------------------------------------------------------------- */
+
+/* Section */
+.features {
+  padding: 80px 40px;
+}
+
+/* Title */
+.features h2 {
+  text-align: center;
+  font-size: 36px;
+  color: #00f7ff;
+  margin-bottom: 50px;
+  text-shadow: 0 0 10px rgba(0, 247, 255, 0.4);
+   background: linear-gradient(90deg, #bb46c5, #2d4bc4);
+    -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Grid */
+.features-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* Card */
+.feature-card {
+  background: rgba(15, 23, 42, 0.5);
+  padding: 30px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+/* Hover */
+.feature-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(0, 247, 255, 0.3);
+  box-shadow: 0 0 20px rgba(0, 247, 255, 0.15);
+}
+
+/* Icon */
+.feature-card .icon {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+/* Title */
+.feature-card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #cbd5f5;
+}
+
+/* Text */
+.feature-card p {
+  font-size: 14px;
+  color: #9ca3af;
+  line-height: 1.6;
+}
+
+/* -------------------------------------------------------------------------------------------------------------------------------------------- */
+
+
+/* Section */
+.stats {
+  padding: 80px 40px;
+}
+
+/* Stats row */
+.stats-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+/* Stat cards */
+.stat-card {
+  background: rgba(15, 23, 42, 0.6);
+  padding: 30px;
+  border-radius: 16px;
+  text-align: center;
+
+  border: 1px solid rgba(0, 255, 150, 0.2);
+  box-shadow: 0 0 20px rgba(0, 255, 150, 0.2);
+
+  transition: 0.3s ease;
+}
+
+/* Hover */
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 30px rgba(0, 255, 150, 0.5);
+}
+
+/* Numbers */
+.stat-card h2 {
+  font-size: 40px;
+  color: #00ffcc;
+  margin-bottom: 10px;
+}
+
+/* Label */
+.stat-card p {
+  color: #9ca3af;
+  font-size: 16px;
+}
+
+/* CTA Box */
+.cta-box {
+  background: rgba(15, 23, 42, 0.6);
+  padding: 60px 30px;
+  border-radius: 20px;
+  text-align: center;
+
+  border: 1px solid rgba(0, 255, 150, 0.2);
+  box-shadow: 0 0 30px rgba(0, 255, 150, 0.25);
+}
+
+/* CTA Title */
+.cta-box h2 {
+  font-size: 32px;
+  color: #00f7ff;
+  margin-bottom: 15px;
+}
+
+/* CTA Text */
+.cta-box p {
+  color: #9ca3af;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+/* Buttons */
+.cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Green button */
+.green {
+  background: linear-gradient(135deg, #00ff88, #00c853);
+  color: #002b1a;
+  box-shadow: 0 0 15px rgba(0, 255, 136, 0.6);
+}
+
+/* Purple button */
+.purple {
+  background: linear-gradient(135deg, #6a5cff, #a855f7);
+  color: white;
+  box-shadow: 0 0 15px rgba(168, 85, 247, 0.6);
+}
+
+/* Button hover */
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+/* ------------------------------------------------------------------------------------------------------------------------------------------------- */
+
+/* Section */
+.live-feed {
+  padding: 60px 40px;
+}
+
+/* Box */
+.feed-box {
+  background: rgba(15, 23, 42, 0.6);
+  border-radius: 16px;
+  padding: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Header */
+.feed-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+/* Title */
+.feed-header h2 {
+  color: #00f7ff;
+  font-size: 28px;
+}
+
+/* Buttons */
+.feed-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+/* Dark button */
+.dark {
+  background: rgba(255, 255, 255, 0.05);
+  color: #cbd5f5;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Cyan button */
+.cyan {
+  background: linear-gradient(135deg, #00c6ff, #00f7ff);
+  color: #001a1a;
+  box-shadow: 0 0 12px rgba(0, 247, 255, 0.6);
+}
+
+/* Paragraph */
+.feed-box p {
+  color: #9ca3af;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* ------------------------------------------------------------------------------------------------------------------------------------------------- */
+
+.footer {
+  text-align: center;
+  padding: 50px 20px;
+  margin-top: 40px;
+
+  background: rgba(10, 15, 25, 0.8);
+  border-top: 1px solid rgba(0, 247, 255, 0.15);
+
+  backdrop-filter: blur(8px);
+}
+
+/* Main line */
+.footer p {
+  color: #9ca3af;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+/* Sub text */
+.footer span {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* -------------------------------------------------------------------------------------------------------------------------------------------------- */
